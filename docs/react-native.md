@@ -1,8 +1,8 @@
-# Rana Maps for React Native — 0.4.0-beta.0
+# Rana Maps for React Native — 0.5.0
 
 Native maps and services for modern React Native on Android API 26+ and iOS 17+. Uses Fabric components and TurboModules, with TypeScript value types. Expo development builds are supported through `app.plugin.js`. Expo Go and legacy architecture are not supported.
 
-Install the [React Native beta archive](https://github.com/jeremiahseun/ranamaps-sdk-examples/releases/tag/0.4.0-beta.0)
+Install the [React Native 0.5.0 release archive](https://github.com/jeremiahseun/ranamaps-sdk-examples/releases/tag/0.5.0)
 and use the matching native packages from Rana Maven and the hosted CocoaPods specification.
 
 ```tsx
@@ -58,6 +58,6 @@ Add `<meta-data android:name="com.ranamaps.API_KEY" android:value="pk_live_..." 
 
 Android's host repositories must include `maven { url 'https://assets.ranamaps.com/maven' }`. For local verification set `RANA_MAVEN_REPOSITORY` to the prepared Maven directory.
 
-Add `pod 'RanaMapsSDK', :podspec => 'https://assets.ranamaps.com/sdk/ios/0.4.0-beta.0/RanaMapsSDK.podspec'` inside the iOS application target, then run pod install. Local consumers can use `:path` with the prepared `RanaMapsSDK` directory; the Expo example accepts `RANA_IOS_BINARY_DIR`. SDK resources/privacy manifests/notices are included in the native archive. Do not link duplicate native copies through another dependency manager.
+Add `pod 'RanaMapsSDK', :podspec => 'https://assets.ranamaps.com/sdk/ios/0.5.0/RanaMapsSDK.podspec'` inside the iOS application target, then run pod install. Local consumers can use `:path` with the prepared `RanaMapsSDK` directory; the Expo example accepts `RANA_IOS_BINARY_DIR`. SDK resources/privacy manifests/notices are included in the native archive. Do not link duplicate native copies through another dependency manager.
 
 See the [Expo sample](../react-native/README.md) for an app using the beta.
