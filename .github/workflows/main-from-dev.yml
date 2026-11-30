@@ -1,0 +1,27 @@
+# main is the production branch. It only takes pull requests from dev.
+# Work goes to dev (directly or through a pull request into dev); when dev is
+# ready, open a pull request from dev into main.
+name: Main only takes dev
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  from-dev:
+    name: Only dev goes into main
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the source branch
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          BASE_REPO: ${{ github.repository }}
+        run: |
+          if [ "$HEAD_REF" != "dev" ] || [ "$HEAD_REPO" != "$BASE_REPO" ]; then
+            echo "::error::main only takes pull requests from this repository's dev branch (this one is from $HEAD_REPO:$HEAD_REF). Point it at dev instead."
+            exit 1
+          fi
+          echo "From dev: OK"
