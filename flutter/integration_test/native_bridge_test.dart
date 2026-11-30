@@ -9,7 +9,7 @@ void main() {
   testWidgets(
     'real Pigeon native service transport, identity and stale handles',
     (tester) async {
-      expect(await RanaMaps.version(), '0.4.0-beta.0');
+      expect(await RanaMaps.version(), '0.5.0');
       var count = 0;
       final client = await RanaClient.create(
         'pk_live_fixture',

@@ -13,7 +13,7 @@ android {
         minSdk = 26
         targetSdk = 37
         versionCode = 1
-        versionName = "0.4.0-beta.0"
+        versionName = "0.5.0"
         manifestPlaceholders["ranaKey"] = project.findProperty("ranaKey") ?: "pk_live_replace_me"
         // A public key limited to this package and its signing certificate: -PranaKey=pk_live_…
         buildConfigField("String", "RANA_KEY", "\"${project.findProperty("ranaKey") ?: "pk_live_replace_me"}\"")
@@ -31,7 +31,7 @@ android {
 kotlin { jvmToolchain(17) }
 
 dependencies {
-    implementation("com.ranamaps:maps-android:0.4.0-beta.0")
+    implementation("com.ranamaps:maps-android:0.5.0")
     val composeBom = platform("androidx.compose:compose-bom:2025.12.00")
     implementation(composeBom)
     implementation("androidx.activity:activity-compose:1.13.0")
