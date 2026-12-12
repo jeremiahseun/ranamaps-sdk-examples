@@ -14,7 +14,7 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         targetSdk = 37
         versionCode = 1
-        versionName = "0.4.0-beta.0"
+        versionName = "0.5.0"
         manifestPlaceholders["ranaKey"] = project.findProperty("ranaKey") ?: "pk_live_replace_me"
         // A public key limited to this package and its signing certificate: -PranaKey=pk_live_…
         buildConfigField("String", "RANA_KEY", "\"${project.findProperty("ranaKey") ?: "pk_live_replace_me"}\"")
@@ -33,7 +33,7 @@ kotlin { jvmToolchain(17) }
 
 dependencies {
     testImplementation("junit:junit:4.13.2")
-    implementation("com.ranamaps:maps-android:0.4.0-beta.0")
+    implementation("com.ranamaps:maps-android:0.5.0")
     val composeBom = platform("androidx.compose:compose-bom:2025.12.00")
     implementation(composeBom)
     androidTestImplementation(composeBom)
