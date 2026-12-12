@@ -1,6 +1,6 @@
 # Rana Maps SDK examples
 
-These samples use Rana Maps SDK `0.4.0-beta.0`. Get a public key restricted to your website origin,
+These samples use Rana Maps SDK `0.5.0`, the first stable release. Get a public key restricted to your website origin,
 Android package and signing certificate, or iOS bundle ID. See [developer guides](https://developers.ranamaps.com/sdks/).
 
 | Platform | Run the sample |
