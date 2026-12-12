@@ -60,4 +60,4 @@ Android's host repositories must include `maven { url 'https://assets.ranamaps.c
 
 Add `pod 'RanaMapsSDK', :podspec => 'https://assets.ranamaps.com/sdk/ios/0.5.0/RanaMapsSDK.podspec'` inside the iOS application target, then run pod install. Local consumers can use `:path` with the prepared `RanaMapsSDK` directory; the Expo example accepts `RANA_IOS_BINARY_DIR`. SDK resources/privacy manifests/notices are included in the native archive. Do not link duplicate native copies through another dependency manager.
 
-See the [Expo sample](../react-native/README.md) for an app using the beta.
+See the [Expo sample](../react-native/README.md) for a complete app.

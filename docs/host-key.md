@@ -58,6 +58,6 @@ For Android services and offline regions, use `RanaClient(context)` and `RanaOff
 
 An absent host key reports `missing_api_key`. A malformed setup value reports `invalid_api_key` during Android resolution or the iOS configuration call. A second, different iOS startup key reports `conflicting_api_key`. Renderer conflicts with an explicitly keyed offline manager report `map_credential_conflict`.
 
-These instructions apply to the upcoming mobile SDK release. The previous preview packages still use their original map key arguments.
+These instructions apply to SDK 0.5.0. The earlier preview packages still use their original map key arguments.
 
 © Rana Maps © OpenStreetMap
