@@ -2,8 +2,8 @@
 
 Native maps and services for modern React Native on Android API 26+ and iOS 17+. Uses Fabric components and TurboModules, with TypeScript value types. Expo development builds are supported through `app.plugin.js`. Expo Go and legacy architecture are not supported.
 
-Install the [React Native 0.5.0 release archive](https://github.com/jeremiahseun/ranamaps-sdk-examples/releases/tag/0.5.0)
-and use the matching native packages from Rana Maven and the hosted CocoaPods specification.
+Run `npm install @ranamaps/maps-react-native@0.5.0`, and use the matching native packages from Rana Maven and the hosted
+CocoaPods specification.
 
 ```tsx
 import {MarkerContent, RanaMap, RanaViewMarker, createClient} from '@ranamaps/maps-react-native';
